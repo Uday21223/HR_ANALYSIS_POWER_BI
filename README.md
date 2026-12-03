@@ -18,7 +18,7 @@ This Power BI project aims to analyze various aspects of Human Resources (HR) da
 
     •	📈  Power Bi (including DAX)
 
-    •	Statistic.<br><br>
+    •	Statistic.
 
 
 ## STEPS:
