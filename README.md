@@ -18,7 +18,7 @@ This Power BI project aims to analyze various aspects of Human Resources (HR) da
 
     •	📈  Power Bi (including DAX)
 
-    •	Statistic.
+    •	Statistic
 
 
 ## STEPS:
@@ -26,7 +26,7 @@ This Power BI project aims to analyze various aspects of Human Resources (HR) da
 1. Data subset collected from online.
 2. Understanding the Data.
 3. Data Cleaning & Finding Missing values.
-4. Data Visualization.<br><br>
+4. Data Visualization.
     
 ## DASHBOARD CONTENT :
 
@@ -56,7 +56,7 @@ This bar graph presents the attrition rates categorized by education fields. It 
 
 ### 6. Attrition Rate By Gender For Different Age Group
 
-The donut chart show the attrition rates segmented by gender within different age groups. It provides a visual breakdown of attrition patterns based on age and gender.<br><br>
+The donut chart show the attrition rates segmented by gender within different age groups. It provides a visual breakdown of attrition patterns based on age and gender.
 
 ## Dashboard Overview : 
 
